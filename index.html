@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="PorehqCRg5NrBsVYUgPfuvt_CvtC6CRhT_uTnqxITfI" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptForge AI — Trending 2026 Gemini, Claude, DeepSeek, Ghibli &amp; Free AI Video Prompts Hub</title>
+  <meta name="description" content="Explore curated 2026 AI Prompts for Gemini, Claude, DeepSeek, Perplexity, Ghibli Art, Nano Banana AI photo edits, Free Daily AI Video Generators, and Python workflow snippets." />
+  <meta name="keywords" content="ai video prompts, ghibli style ai prompt, nano banana ai image prompt, gemini prompts, deepseek coding prompts, free ai video generator daily credits, python ai automation" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "PromptForge AI",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script defer src="ads-config.js"></script>
+  <script defer src="ad-bridge.js"></script>
+</head>
+<body>
+  <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <div id="loader-overlay" class="loader-overlay hidden" role="status" aria-live="polite">
+    <div class="reactor-wrap">
+      <svg class="reactor-svg" viewBox="0 0 156 156">
+        <circle class="ring r-track" cx="78" cy="78" r="60" />
+        <circle id="loader-ring-prog" class="ring r-prog" cx="78" cy="78" r="60" />
+        <circle class="ring r1" cx="78" cy="78" r="46" />
+        <circle class="ring r2" cx="78" cy="78" r="32" />
+      </svg>
+      <div id="loader-pct" class="loader-pct">0%</div>
+    </div>
+    <h3 id="loader-title" style="margin:0;">Synthesizing Prompt</h3>
+    <div class="prog-track"><div id="loader-bar" class="prog-fill"></div></div>
+    <p id="loader-sub" class="muted" style="margin:0;">Scoring clarity, camera tokens &amp; constraints...</p>
+    <div class="stage-row">
+      <span id="st-0" class="st-chip on">1. Parse Context</span>
+      <span id="st-1" class="st-chip">2. Inject Style Matrix</span>
+      <span id="st-2" class="st-chip">3. Export Ready</span>
+    </div>
+    <button id="btn-loader-cancel" class="btn sm glass" type="button">Cancel</button>
+  </div>
+
+  <div id="toast-bar" class="toast hidden"></div>
+
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-orb" aria-hidden="true"></div>
+      <div>
+        <div class="brand-title">PROMPTFORGE <span>AI STUDIO</span></div>
+        <div class="brand-sub">Gemini · Claude · DeepSeek · Ghibli/Nano · AI Video &amp; Python Lab</div>
+      </div>
+    </div>
+    <div class="pill-live" id="ad-live-badge">ZERO-KEY VAULT · SAFE ADS</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-tag">THREE.JS 3D MOTION · 2026 VIRAL PROMPT &amp; CODE VAULT</div>
+      <h1>AI Photo, Video &amp; Coding Prompts for <span class="grad">Gemini, Claude &amp; DeepSeek</span></h1>
+      <p>
+        Ghibli aur Nano Banana photo edit prompts, cinematic AI video camera prompts, free daily 10-15 AI video generator tracker, aur ready-to-run Python workflow scripts 1-click mein copy ya customize karo.
+      </p>
+    </section>
+
+    <nav class="tabs-bar" aria-label="PromptForge tabs">
+      <button class="tab-btn active" data-tab="vault" type="button" data-ad-action="1">Trending Prompt Vault</button>
+      <button class="tab-btn" data-tab="builder" type="button" data-ad-action="1">Custom Prompt Architect</button>
+      <button class="tab-btn" data-tab="video" type="button" data-ad-action="1">Free Daily AI Video Stack (10–15/day)</button>
+      <button class="tab-btn" data-tab="code" type="button" data-ad-action="1">Python &amp; AI Automation Snippets</button>
+    </nav>
+
+    <!-- TAB 1: TRENDING VAULT -->
+    <section id="panel-vault" class="studio-panel">
+      <div class="card">
+        <h2>Explore High-Performing 2026 Prompt Templates</h2>
+        <div class="row">
+          <input id="pf-search" type="text" class="in-dark" style="flex:1;min-width:220px;" placeholder="Filter prompts (e.g. Ghibli, Nano Banana, DeepSeek, Video, SEO)..." />
+          <select id="pf-cat" class="sel-dark">
+            <option value="all">All Categories</option>
+            <option value="image">Ghibli / Nano Image Prompts</option>
+            <option value="video">AI Video Motion Prompts</option>
+            <option value="coding">Claude / DeepSeek Dev</option>
+            <option value="research">Perplexity / SEO / Gemini</option>
+          </select>
+        </div>
+        <div id="pf-grid" class="prompt-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CUSTOM ARCHITECT -->
+    <section id="panel-builder" class="studio-panel hidden">
+      <div class="two-col">
+        <div class="card">
+          <h2>Interactive Prompt Architect &amp; Scorer</h2>
+          <p class="muted">Select target engine, role, lighting/camera motion, and constraints to compile a battle-tested prompt.</p>
+          <div class="field-grid">
+            <div class="field"><label>Target AI Model</label>
+              <select id="ab-model" class="sel-dark" style="width:100%;">
+                <option value="Google Gemini / Nano Banana">Google Gemini / Nano Banana</option>
+                <option value="Kling AI / PixVerse / Veo Video">Kling AI / PixVerse / Veo Video</option>
+                <option value="Claude / DeepSeek Architect">Claude / DeepSeek Architect</option>
+                <option value="Perplexity Deep Research">Perplexity Deep Research</option>
+              </select>
+            </div>
+            <div class="field"><label>Camera / Output Style</label>
+              <select id="ab-style" class="sel-dark" style="width:100%;">
+                <option value="Hand-drawn Studio Ghibli anime watercolor, soft sunbeams">Studio Ghibli Cozy Anime</option>
+                <option value="Unreal Engine 5 photorealistic volumetric fog, 35mm f/1.8">Photorealistic 35mm Cinema</option>
+                <option value="Clean modular production code with unit tests & edge checks">Production Engineer Specs</option>
+                <option value="Structured citation-backed executive briefing table">Structured Citation Report</option>
+              </select>
+            </div>
+          </div>
+          <div class="field" style="margin-top:10px;"><label>Core Subject / Objective</label>
+            <input id="ab-subject" type="text" class="in-dark" value="Cyberpunk street mechanic repairing a hovering scooter in monsoon rain" />
+          </div>
+          <div class="field" style="margin-top:10px;"><label>Motion / Technical Directives</label>
+            <input id="ab-extra" type="text" class="in-dark" value="Slow orbital drone arc, neon reflections on wet asphalt, crisp 60fps micro-details" />
+          </div>
+          <div class="field" style="margin-top:10px;"><label>Negative Constraints (What to avoid)</label>
+            <input id="ab-neg" type="text" class="in-dark" value="no blur, no distorted hands, no watermarks, no cluttered text" />
+          </div>
+          <div class="row">
+            <button id="btn-ab-compile" class="btn accent" type="button" data-ad-action="1">Compile &amp; Score Prompt (0% → 100%)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Compiled Prompt Output &amp; Quality Meter</h2>
+          <div id="ab-score" class="muted" style="font-weight:700;color:#34d399;">Quality Score: 92 / 100 · ~48 tokens</div>
+          <textarea id="ab-out" class="in-dark" rows="10" readonly></textarea>
+          <div class="row">
+            <button id="btn-ab-copy" class="btn accent" type="button" data-ad-action="1">Copy Compiled Prompt</button>
+            <button id="btn-ab-json" class="btn pink" type="button" data-ad-action="1">Export .JSON Blueprint</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: FREE DAILY AI VIDEO STACK -->
+    <section id="panel-video" class="studio-panel hidden">
+      <div class="card">
+        <h2>Daily Free AI Video Generator Stack Tracker (10–15 Videos/Day Legal Free Tiers)</h2>
+        <p class="muted">Track your daily free tier runs across top public video platforms cleanly without exhausting a single provider.</p>
+        <div id="vid-stack-grid" class="prompt-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PYTHON & WORKFLOW SNIPPETS -->
+    <section id="panel-code" class="studio-panel hidden">
+      <div class="card">
+        <h2>Ready-to-Use Python, AI API &amp; Workflow Automation Snippets</h2>
+        <p class="muted">Copy or download battle-tested Python &amp; bash templates for Gemini/OpenAI-compatible pipelines, FFmpeg framing, and SEO automation.</p>
+        <div id="code-grid" class="prompt-grid"></div>
+      </div>
+    </section>
+
+    <section class="card faq-card">
+      <h2>FAQ &amp; Network Hub</h2>
+      <details open>
+        <summary>How can I generate 10–15 crisp AI videos daily without paying per clip?</summary>
+        <p class="muted">Combine free daily-refresh credits across Bing Video Creator, PixVerse, Kling AI free daily login credits, and HuggingFace open weights (Wan2.1/LTX) using our daily quota checklist above.</p>
+      </details>
+      <details>
+        <summary>Do these Nano Banana &amp; Ghibli prompts preserve facial likeness?</summary>
+        <p class="muted">Yes — include lighting match, identity lock ("preserve exact facial structure and skin tone"), and camera lens directives provided in the vault.</p>
+      </details>
+      <div class="cross-hub">
+        <span><b>Network Studios:</b></span>
+        <a href="https://omniforge-studio-3d.vercel.app/" target="_blank" rel="noopener">OmniForge Studio</a>
+        <a href="https://goldpulse-tools.vercel.app/" target="_blank" rel="noopener">GoldPulse Utilities</a>
+        <a href="https://cricketx-esports.vercel.app/" target="_blank" rel="noopener">CricketX Gaming</a>
+        <a href="https://hypercast-studio.vercel.app/" target="_blank" rel="noopener">HyperCast 1080p60</a>
+        <a href="https://pocketverse-hub.vercel.app/" target="_blank" rel="noopener">PocketVerse Hub</a>
+      </div>
+    </section>
+  </main>
+
+  <script defer src="motion3d.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
